@@ -1,0 +1,6 @@
+@Prasunna.LLM_HostAddress = http://localhost:5259
+
+GET {{Prasunna.LLM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
